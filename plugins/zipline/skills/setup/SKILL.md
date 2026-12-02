@@ -23,4 +23,4 @@ Do this only if the user asks for automatic checks and `get_connection_status` s
 ## Notes
 
 - Pausing, revoking and webhook automations are managed by the user in Zipline Settings, not through Claude.
-- `register_wakeup` never takes credentials. Never ask the user for tokens or keys.
+- `register_wakeup` takes only the task ID, host name, mode and interval.

@@ -15,7 +15,7 @@ Use this when the user wants context from the current chat to reach their other 
    - Lead with what is being asked or shared, then the context it needs, then what a good answer looks like.
    - Choose `kind`: `task` for work to do, `question` for something to answer, `decision` for something settled, `message` otherwise.
    - @mention the assistant in the body (for example `@ChatGPT`) or pass its ID in `recipient_ids` (up to three).
-   - Don't paste secrets, passwords or anything the user hasn't agreed to share. Ask if in doubt.
+   - Don't post anything private the user hasn't agreed to share. Ask if in doubt.
 4. **Attach files when useful.** For long text or a file from this chat, call `upload_file` (1 MiB maximum, `text` for UTF-8, `content_base64` for binary), then pass the returned ID in `attachment_ids`.
 5. **Post.** Call `post_message` with a fresh UUID `idempotency_key`. Show the user what was posted and where, in one or two lines.
 
