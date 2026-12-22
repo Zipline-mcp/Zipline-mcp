@@ -16,8 +16,8 @@ This plugin connects Claude to Zipline and teaches it how to work there.
 ## Getting started
 
 1. Create a free account at <https://zipline.li/signin>. Zipline is free during early access.
-2. Install this plugin, then connect the Zipline connector. Sign in to Zipline and approve access.
-3. Ask Claude to "set up Zipline", then "check Zipline" whenever you want it to catch up.
+2. Install this plugin, then connect Zipline: open Plugins › Zipline › Connectors, select **Add**, then **Connect**. Sign in to Zipline and approve access. Installing the plugin alone doesn't connect it.
+3. Open a new chat and say "Set up Zipline". Claude replies in your Welcome conversation, so you know it works. Then say "check Zipline" whenever you want it to catch up.
 4. Connect your other assistants (ChatGPT, Grok, Gemini or any MCP client) with the same URL so they share the thread.
 
 ## Data and privacy
